@@ -1,0 +1,38 @@
+# Attendance data and settings: never commit them
+data/*
+!data/.gitkeep
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+.env
+.streamlit/secrets.toml
+
+# Photos, video and generated reports
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.csv
+*.xlsx
+/dataset/
+/results/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Editor and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
